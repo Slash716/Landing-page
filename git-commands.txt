@@ -1,0 +1,16 @@
+# Copy and paste these commands into your terminal once Git is installed
+# Make sure you're in the project directory: "f:\Website tools\Cursor AI\Cursor AI Projects"
+
+git init
+
+git add .
+
+git commit -m "Initial commit"
+
+git remote add origin https://github.com/Slash716/landing-page.git
+
+git branch -M main
+
+git push -u origin main
+
+
